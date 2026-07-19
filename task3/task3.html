@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AITK Book Library</title>
+    <link rel="stylesheet" href="task3.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>BOOK LIBRARY</h1>
+        <p>Manage your book collection, track borrowing history, and organize by category.</p>
+    </header>
+
+    <main class="container">
+        <section class="controls-panel">
+            <div class="card">
+                <h2>Add New Book</h2>
+                <form id="book-form">
+                    <div class="form-group">
+                        <label for="book-title">Book Title</label>
+                        <input type="text" id="book-title" required placeholder="e.g., OOAD">
+                    </div>
+                    <div class="form-group">
+                        <label for="book-author">Author</label>
+                        <input type="text" id="book-author" required placeholder="e.g., Grady Booch">
+                    </div>
+                    <div class="form-group">
+                        <label for="book-category">Category</label>
+                        <select id="book-category">
+                            <option value="OOAD">OOAD</option>
+                            <option value="AT & CD">AT & CD</option>
+                            <option value="AI">AI</option>
+                            <option value="CN & IP">CN & IP</option>
+                            <option value="IQT & A">IQT & A</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Add Book</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <h2>Search & Filter</h2>
+                <div class="form-group">
+                    <input type="text" id="search-bar" placeholder="Search by title or author...">
+                </div>
+                <div class="form-group">
+                    <label for="filter-category">Filter by Category</label>
+                    <select id="filter-category">
+                        <option value="All">All Categories</option>
+                        <option value="OOAD">OOAD</option>
+                        <option value="AT & CD">AT & CD</option>
+                        <option value="AI">AI</option>
+                        <option value="CN & IP">CN & IP</option>
+                        <option value="IQT & A">IQT & A</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <section class="display-panel">
+            <div class="card">
+                <h2>Your Collection</h2>
+                <div id="books-grid" class="books-grid">
+                    <p class="empty-message">No books in library yet. Add some above!</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Borrowing History</h2>
+                <div class="table-wrapper">
+                    <table id="history-table">
+                        <thead>
+                            <tr>
+                                <th>Book Title</th>
+                                <th>Borrower</th>
+                                <th>Action</th>
+                                <th>Date/Time</th>
+                            </tr>
+                        </thead>
+                        <tbody id="history-log">
+                            <tr>
+                                <td colspan="4" class="text-center empty-message">No history available yet.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="task3.js"></script>
+</body>
+
+</html>
